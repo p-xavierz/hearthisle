@@ -136,7 +136,6 @@ O jogo foi feito em **mais de 150 etapas** pequenas, cada uma implementada, test
 | **Mundo maior e mais leve** | 154–157 | Pacote de equilíbrio, construir em outras ilhas, **ilhas criadas sob demanda**, balanceamento com simulação de 16 dias |
 | **Subterrâneo** | 158 | **Cavernas** em cada ilha pela Mina, mineradores trabalhando dentro delas, ilha principal maior, ilhas vizinhas escondidas |
 | **Segurança** | 160 | Servidor online protegido contra falsificação de jogador, enxurrada de mensagens e conexões de outros sites |
-| **Nome oficial** | 159 | O jogo passa a se chamar **Hearthisle** e ganha uma vitrine pública sem os assets pagos |
 
 ## 🎨 Créditos
 
