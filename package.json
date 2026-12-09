@@ -1,0 +1,9 @@
+{
+  "name": "hearthisle-online",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Servidor online (coop) do jogo Hearthisle",
+  "main": "servidor.js",
+  "scripts": { "start": "node servidor.js" },
+  "engines": { "node": ">=18" }
+}
